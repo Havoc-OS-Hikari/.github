@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/havoc-os-hikari.png" alt="Havoc-OS Hikari" width="100%">
+<img src="havoc-os-hikari.png" alt="Havoc-OS Hikari" width="100%">
 
 # Havoc-OS Hikari
 
